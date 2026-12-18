@@ -4,8 +4,8 @@
     Tela de Admin
 </h1>
 
-<h2>
-    Bem vindo, <?= $user ?>
-</h2>
+<h2><?= $user ?></h2>
+
+<?php include('partials/form.php') ?>
 
 <?php require_once 'partials/footer.php'; ?>
