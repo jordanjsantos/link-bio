@@ -1,7 +1,8 @@
 <?php
 
-echo "<h1>Hello World!</h1>";
+$title = 'Meu Youtube!!!';
+$count = 1204;
 
+echo $title;
 echo "<hr>";
-
-echo "<p>Começo do curso, aula 1</p>";
+echo $count . ' cliques';
