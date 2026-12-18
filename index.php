@@ -1,4 +1,10 @@
-<?php require_once 'partials/header.php'; ?>
+<?php
+require_once 'partials/header.php'; 
+?>
+
+<h2>
+    <?= $user ?>
+</h2>
 
 <?php foreach (activeCards($cards) as $card): ?>
     <a href="<?= $card['url'] ?>">

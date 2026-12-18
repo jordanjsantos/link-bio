@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <?php
+$user = $_GET['user'] ?? 'Jordan Santos'; 
 
 $cards = [
     [
@@ -43,17 +44,8 @@ function activeCards(array $cards): array
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bio - Jordan Santos</title>
-    <style>
-        body {
-            background-color: #6D4AFF;
-            color: #FFF;
-        }
+    <title>Bio - <?= $user ?></title>
 
-        a {
-            color: #FFF;
-            font-weight: bold;
-        }
-    </style>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
