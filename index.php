@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <?php
 
 $cards = [
@@ -36,16 +37,35 @@ function activeCards(array $cards): array
 
     return $active;
 }
+?>
 
-/**
- * Display the card on screen
- */
-function renderCard(array $card): void 
-{
-    echo "<a href='{$card['url']}'>{$card['title']}</a><br>";
-    echo "{$card['count']} cliques.<hr>";
-}
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bio - Jordan Santos</title>
+    <style>
+        body {
+            background-color: #6D4AFF;
+            color: #FFF;
+        }
 
-foreach (activeCards($cards) as $card) {
-    renderCard($card);
-}
+        a {
+            color: #FFF;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <?php foreach (activeCards($cards) as $card): ?>
+        <a href="<?= $card['url'] ?>">
+            <?= $card['title'] ?>
+            <br>
+        </a>
+        <?= $card['count'] ?> cliques.
+        <hr>
+    <?php endforeach; ?>
+
+</body>
+</html>
