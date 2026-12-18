@@ -21,11 +21,31 @@ $cards = [
     ]
 ];
 
-foreach ($cards as $card) {
-    if ($card['active'] === true) {
-        echo "<a href='{$card['url']}'>{$card['title']}</a><br>";
-        echo "{$card['count']} cliques.";
-        
-        echo "<hr>";
+/**
+ * Check whether the card should be displayed
+ */
+function activeCards(array $cards): array
+{
+    $active = [];
+
+    foreach ($cards as $card) {
+            if ($card['active'] === true) {
+            $active[] = $card;
+        }
     }
+
+    return $active;
+}
+
+/**
+ * Display the card on screen
+ */
+function renderCard(array $card): void 
+{
+    echo "<a href='{$card['url']}'>{$card['title']}</a><br>";
+    echo "{$card['count']} cliques.<hr>";
+}
+
+foreach (activeCards($cards) as $card) {
+    renderCard($card);
 }
