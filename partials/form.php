@@ -1,11 +1,6 @@
 <h3>Adicionar Link</h3>
 
-<?php
-$title = $_POST['title'] ?? '';
-$url = $_POST['url'] ?? '';
-?>
-
-<form method="post">
+<form method="post" action="index.php">
     <div>
         <label for="title">Título do Formulário</label>
         <input type="text" name="title">
@@ -19,9 +14,3 @@ $url = $_POST['url'] ?? '';
 
     <button type="submit">Cadastrar</button>
 </form>
-
-<?php
-if ($title !== '' && $url !== '') {
-    echo $title . ' ' . $url;
-}
-?>

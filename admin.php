@@ -8,4 +8,8 @@
 
 <?php include('partials/form.php') ?>
 
+<?php foreach ($cards as $card): ?>
+    <?php require 'partials/cards.php' ?>
+<?php endforeach; ?>
+
 <?php require_once 'partials/footer.php'; ?>

@@ -7,3 +7,19 @@ a {
     color: #FFF;
     font-weight: bold;
 }
+
+.card {
+    background-color: #FFF;
+    color: #17102E;
+    border-radius: 10px;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.card a {
+    color: #17102E;
+}
+
+.card-inactive {
+    opacity: .5;
+}
